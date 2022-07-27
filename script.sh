@@ -26,8 +26,6 @@ for v in "${VST3Paths[@]}"; do
 	done
 done
 
-######################################################
-
 filenames2="$(find "${VST2}" -type d | sort -V | grep "/Contents/MacOS" | sed 's! !\\ !g')"
 IFS2=$'\n' read -r -d '' -a filenames2 <<< "$filenames2"
 for filename in "${filenames2[@]}"; do
@@ -43,8 +41,6 @@ for v in "${VST2Paths[@]}"; do
 		printf "\n" | tee -a VST2_Results.log
 	done
 done
-
-######################################################
 
 filenames3="$(find "${AU}" -type d | sort -V | grep "/Contents/MacOS" | sed 's! !\\ !g')"
 IFS3=$'\n' read -r -d '' -a filenames3 <<< "$filenames3"

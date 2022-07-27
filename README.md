@@ -3,6 +3,8 @@ A broken, mostly useless script that outputs information regarding plugin (VST &
 
 If anyone comes across this mess feel free to contribute in any way you can. AFAIK, a concept like this doesn't exist at the moment.
 
+**This is due to be changed into Python 3**
+
 # To-Do
 - [x] Fix VST2 issue - probably something to do with _find_ or the _array_ not working correctly)
 - [ ] Make log files more reader friendly - at the moment you'll have to search for **arm64**
