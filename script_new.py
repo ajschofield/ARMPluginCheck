@@ -6,8 +6,7 @@ def find_plugin_files(plugin_dir):
     plugin_files = []
     for root, _, files in os.walk(plugin_dir):
         if '/Contents/MacOS' in root:
-            for file in files:
-                plugin_files.append(os.path.join(root, file))
+            plugin_files.extend(os.path.join(root, file) for file in files)
     return plugin_files
 
 def write_log(plugin_files, log_file):
