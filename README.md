@@ -1,20 +1,35 @@
 # ARMPluginCheck (MacOS)
-A broken, mostly useless script that outputs information regarding plugin (VST &amp; AU) architecture type. It basically spams the _find_ command recursively.
+~A broken, mostly useless script that outputs information regarding plugin (VST &amp; AU) architecture type. It basically spams the _find_ command recursively.~
 
-If anyone comes across this mess feel free to contribute in any way you can. AFAIK, a script like this doesn't exist at the moment.
+~If anyone comes across this mess feel free to contribute in any way you can. AFAIK, a script like this doesn't exist at the moment.~
 
-**This is due to be remade in Python 3 instead of Bash**
+Finally, it's been written in Python.
 
 # To-Do
 - [x] Fix VST2 issue - probably something to do with _find_ or the _array_ not working correctly)
-- [ ] Make log files more reader friendly - at the moment you'll have to search for **arm64**
-- [ ] Clean up the code - I know it's ugly, but I've only recently started to learn bash...
+- [x] Make log files more reader friendly - at the moment you'll have to search for **arm64**
+- [x] Clean up the code - I know it's ugly, but I've only recently started to learn bash...
 
-# Very Basic Steps on Execution
+# Usage
 
-1. Open Terminal
-2. ```cd``` to where you've ```git clone```'d the repo
-3. ```chmod +x script.sh``` to make file executable
+## Python Script (New)
+
+You can now specify custom directories for VST2, VST3 and AU plugins.
+
+```python3 ./script_new.py --help```
+
+```
+Analyze audio plugin files.
+
+options:
+  -h, --help   show this help message and exit
+  --vst3 VST3  VST3 plugin directory.
+  --vst2 VST2  VST2 plugin directory.
+  --au AU      AU plugin directory.
+```
+
+## Bash Script (Old)
+
 4. ```./script.sh```
 
-You'll find the output logs in the same area you ran the script.
+You'll find the output logs in the same area you ran the script for both scripts.
