@@ -17,6 +17,11 @@ def write_log(plugin_files, log_file):
             # Extract plugin name and check for arm64 architecture
             plugin_name = Path(file).parents[2].name
             is_arm64 = "arm64" in file_type
+            
+            if is_arm64 is True:
+                is_arm64 = "True " + "✅"
+            else:
+                is_arm64 = "False " + "❌"
 
             # Write plugin name and Apple Silicon native status to the log file
             f.write(f'Plugin: {plugin_name}\n')
